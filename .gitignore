@@ -18,13 +18,11 @@ yarn-error.log*
 
 # Local Environment Variables
 .env*.local
-.env
 
 # Editor & OS files
 .DS_Store
 *.pem
 .idea/
-.vscode/
 *.suo
 *.ntvs*
 *.njsproj
@@ -37,3 +35,4 @@ yarn-error.log*
 
 # Antigravity Brain Task logs
 *.log
+config.bat
